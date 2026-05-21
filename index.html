@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="개인 포트폴리오 — 웹 개발 프로젝트와 연락처">
+  <title>Portfolio | Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="홈으로 이동">
+        <span class="logo__mark">P</span>
+        <span class="logo__text">Portfolio</span>
+      </a>
+
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        type="button"
+        aria-label="메뉴 열기"
+        aria-expanded="false"
+        aria-controls="navMenu"
+      >
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="navMenu" aria-label="주요 메뉴">
+        <ul class="nav__list">
+          <li><a href="#hero" class="nav__link">Home</a></li>
+          <li><a href="#projects" class="nav__link">Projects</a></li>
+          <li><a href="#contact" class="nav__link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="hero__eyebrow">Frontend Developer</p>
+          <h1 class="hero__title">
+            안녕하세요,<br>
+            <span class="hero__highlight">창의적인 웹</span>을 만듭니다
+          </h1>
+          <p class="hero__desc">
+            반응형 UI, 접근성, 그리고 사용자 경험에 집중합니다.
+            아래에서 최근 프로젝트를 확인해 보세요.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn btn--primary">프로젝트 보기</a>
+            <a href="#contact" class="btn btn--ghost">연락하기</a>
+          </div>
+        </div>
+        <div class="hero__visual">
+          <div class="hero__image-wrap">
+            <img
+              src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=800&q=80"
+              alt="노트북으로 코딩하는 작업 환경"
+              class="hero__image"
+              width="800"
+              height="600"
+              loading="eager"
+            >
+            <div class="hero__image-glow" aria-hidden="true"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="container">
+        <header class="section__header">
+          <p class="section__eyebrow">Selected Work</p>
+          <h2 class="section__title">프로젝트</h2>
+          <p class="section__desc">
+            디자인부터 구현까지 직접 진행한 대표 작업입니다.
+          </p>
+        </header>
+
+        <div class="projects__grid">
+          <article class="card">
+            <div class="card__thumb">
+              <img
+                src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&q=80"
+                alt=""
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+              <span class="card__tag">Responsive</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">반응형 디자인 프로젝트</h3>
+              <p class="card__text">
+                모바일·태블릿·데스크톱 브레이크포인트를 정의하고,
+                CSS Grid와 Flexbox로 일관된 레이아웃을 구현했습니다.
+                터치 친화적 UI와 성능 최적화를 함께 적용했습니다.
+              </p>
+              <ul class="card__tags">
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>Media Queries</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__thumb">
+              <img
+                src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=80"
+                alt=""
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+              <span class="card__tag">AI</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">AI 홈페이지 제작 프로젝트</h3>
+              <p class="card__text">
+                생성형 AI 서비스 랜딩 페이지를 기획·디자인·퍼블리싱했습니다.
+                인터랙티브 데모 섹션과 FAQ, CTA 흐름을 설계해 전환율을 높였습니다.
+              </p>
+              <ul class="card__tags">
+                <li>JavaScript</li>
+                <li>Animation</li>
+                <li>UX Writing</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__thumb">
+              <img
+                src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=600&q=80"
+                alt=""
+                width="600"
+                height="400"
+                loading="lazy"
+              >
+              <span class="card__tag">Dashboard</span>
+            </div>
+            <div class="card__body">
+              <h3 class="card__title">데이터 대시보드 UI</h3>
+              <p class="card__text">
+                차트·필터·테이블이 포함된 관리자 대시보드를 제작했습니다.
+                다크 모드, 키보드 내비게이션, 컴포넌트 재사용 구조를 적용했습니다.
+              </p>
+              <ul class="card__tags">
+                <li>Vanilla JS</li>
+                <li>Accessibility</li>
+                <li>Design System</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container contact__grid">
+        <header class="section__header contact__intro">
+          <p class="section__eyebrow">Get in Touch</p>
+          <h2 class="section__title">Contact</h2>
+          <p class="section__desc">
+            프로젝트 제안이나 협업 문의를 남겨 주세요.
+            빠른 시일 내에 답변 드리겠습니다.
+          </p>
+        </header>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="name" class="form-label">이름</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form-input"
+              placeholder="홍길동"
+              required
+              autocomplete="name"
+            >
+            <span class="form-error" id="nameError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="email" class="form-label">이메일</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-input"
+              placeholder="hello@example.com"
+              required
+              autocomplete="email"
+            >
+            <span class="form-error" id="emailError" role="alert"></span>
+          </div>
+
+          <div class="form-group">
+            <label for="message" class="form-label">메시지</label>
+            <textarea
+              id="message"
+              name="message"
+              class="form-input form-input--textarea"
+              rows="5"
+              placeholder="문의 내용을 입력해 주세요."
+              required
+            ></textarea>
+            <span class="form-error" id="messageError" role="alert"></span>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--full">메시지 보내기</button>
+          <p class="form-success" id="formSuccess" hidden role="status">
+            메시지가 전송되었습니다. 감사합니다!
+          </p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__copy">&copy; <span id="year"></span> Portfolio. All rights reserved.</p>
+      <a href="#hero" class="footer__top">맨 위로</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
